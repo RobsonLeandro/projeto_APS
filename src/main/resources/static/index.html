@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCEANNE E-COMERCE — E-commerce ADS</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topo">
+  <a class="logo" href="#/">OCEANNE E-COMERCE</a>
+  <input id="busca" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+  <div class="acoes">
+    <button id="btnConta" class="acao" type="button"><span class="ico">👤</span><span id="rotuloConta">Entrar</span></button>
+    <a class="acao" href="#/carrinho"><span class="ico">🛒<b id="contador">0</b></span><span>Carrinho</span></a>
+  </div>
+</header>
+<nav class="menu">
+  <button id="btnCategorias" class="btn-cat" type="button">☰ Categorias</button>
+  <a href="#/" data-rota="">Início</a>
+  <a href="#/produtos" data-rota="produtos">Produtos</a>
+  <a href="#/pedidos" data-rota="pedidos">Meus pedidos</a>
+  <a href="#/painel" data-rota="painel" id="linkPainel" hidden>Painel</a>
+</nav>
+<div class="layout">
+  <aside id="lateral" class="lateral"></aside>
+  <main id="tela"></main>
+</div>
+
+<dialog id="dlgConta">
+  <form id="formConta" method="dialog">
+    <h2 id="tituloConta">Entrar</h2>
+    <div id="camposCadastro" hidden>
+      <label>Nome<input name="nome" autocomplete="name"></label>
+      <label>Endereço<input name="endereco" autocomplete="street-address"></label>
+    </div>
+    <label>Login<input name="login" autocomplete="username" required></label>
+    <label>Senha<input name="senha" type="password" autocomplete="current-password" required></label>
+    <p id="erroConta" class="erro" role="alert"></p>
+    <div class="linha">
+      <button class="primario" type="submit">Entrar</button>
+      <button type="button" id="alternarConta" class="link">Criar conta</button>
+      <button type="button" id="fecharConta" class="link">Cancelar</button>
+    </div>
+    <p class="dica">Demonstração: <b>ana</b> / 123 (cliente) · <b>admin</b> / admin123 (funcionário)</p>
+  </form>
+</dialog>
+
+<dialog id="dlgFoto" aria-label="Visualizar foto do produto">
+  <img id="fotoAmpliada" alt="">
+  <p id="legendaFoto"></p>
+  <button type="button" id="fecharFoto" class="primario">Fechar</button>
+</dialog>
+
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
