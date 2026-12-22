@@ -282,3 +282,4 @@ As classes Usuario, Cliente e Funcionario foram implementadas com herança. Prod
 
 As operações de negócio indicadas nas entidades do diagrama (como adicionarItem, finalizarPedido e aprovarPagamento) foram transpostas para a camada service, mantendo as classes de model como POJOs, conforme o padrão Service Layer adotado na disciplina. Valores monetários usam BigDecimal (em vez de float/double), e identificadores usam Long (BIGINT)
 
+"# projeto_APS" 
